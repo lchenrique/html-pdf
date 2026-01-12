@@ -1,0 +1,5 @@
+# Dependências Python
+playwright
+PyPDF2
+python-dotenv
+requests
